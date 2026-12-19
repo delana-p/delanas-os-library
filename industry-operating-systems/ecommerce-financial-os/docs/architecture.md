@@ -2,7 +2,7 @@
 
 ## Design Objective
 
-The E-Commerce Financial Operations System creates a controlled path from fragmented commerce activity to supported accounting records and reviewer-ready close evidence.
+The Commerce Financial OS design traces a path from fragmented commerce activity to supported accounting records and reviewer-ready close evidence.
 
 It is designed around one central rule: **the accounting path follows the economic substance of the channel**.
 
@@ -28,11 +28,11 @@ Used for calculations that should produce the same answer from the same inputs, 
 
 ### Automation orchestration
 
-Used to schedule intake, validate availability, route channel data, invoke controlled calculations, stop failed payloads, and deliver review packages.
+Proposed for scheduling intake, validating availability, routing channel data, invoking controlled calculations, stopping failed payloads and delivering review packages.
 
 ### AI-assisted review
 
-Used to classify exceptions, identify patterns, suggest likely matches, summarize unresolved items, and recommend next actions. AI assistance does not replace approval for material accounting judgment.
+A reviewer could use AI to classify exceptions, identify patterns, suggest likely matches and summarize unresolved items. AI assistance does not replace approval for material accounting judgment.
 
 ### Human judgment
 
