@@ -1,36 +1,22 @@
-# Delana's OS Library
+# Delana’s financial systems portfolio
 
-> A personal portfolio of industry-specific financial operating systems designed by Delana Prudhomme.
+I’m Delana Prudhomme. I design financial workflows that connect operating activity to cash, accounting records and management decisions. These are synthetic case studies. They illustrate the questions a reviewer should ask and the evidence needed to answer them.
 
-I build financial systems around the way a business earns revenue, receives cash, manages costs, and makes decisions. This library highlights selected work across accounting operations, reconciliations, reporting, and financial systems design.
+## [Commerce Financial OS](industry-operating-systems/ecommerce-financial-os/)
 
-## Featured Build
+**Why does a bank deposit differ from sales?** Follow a direct sale through marketplace fees and settlement timing, or trace a retailer short payment to the outstanding invoice. The [sample close package](industry-operating-systems/ecommerce-financial-os/examples/synthetic-close-package.md) separates supported timing items from unresolved differences.
 
-### [E-Commerce Financial OS](industry-operating-systems/ecommerce-financial-os/)
+Examples cover CPG & Consumer Products and Multichannel Retail & Apparel. Manufacturing & Production is a broader research area. The current inventory examples stop at fulfillment and distribution.
 
-A financial operations framework designed for the complexity of modern commerce businesses operating across direct-to-consumer, marketplaces, wholesale, national retail, and third-party logistics.
+## [SaaS Financial OS](industry-operating-systems/saas-financial-os/)
 
-The Ecommerce portfolio covers four operating profiles:
+**How can recurring revenue rise while cash remains tight?** Compare self-serve billing and B2B contracts, then review a hybrid model. The [synthetic executive package](industry-operating-systems/saas-financial-os/examples/synthetic-executive-finance-package.md) shows the monthly recurring revenue bridge, expense variance and a runway scenario.
 
-- Multi-channel DTC
-- B2B and DTC omnichannel
-- High-volume DTC, marketplace, and national retail
-- CPG, big-box retail, DTC, and 3PL
-
-### [SaaS Financial OS](industry-operating-systems/saas-financial-os/)
-
-A financial operations portfolio designed for recurring-revenue businesses across self-serve subscriptions, sales-assisted B2B contracts, hybrid revenue models, and lean SaaS finance environments.
-
-The SaaS portfolio covers four operating profiles:
-
-- Self-serve subscription SaaS
-- B2B contract SaaS
-- Hybrid B2B and self-serve SaaS
-- Lean SaaS finance and executive reporting
+The questions apply to bootstrapped and growing operators, VC-backed teams, founders preparing to raise, and AI subscription companies. Separate services margins and AI usage costs are future examples.
 
 ## [Multi-Year Cleanup Workflows](cleanup-workflows/)
 
-Portfolio workflows for reconstructing historical accounting records and producing reliable year-by-year financial reporting for:
+These case studies show how to reconstruct prior periods and reconcile opening balances across four business models.
 
 - Omnichannel e-commerce
 - Marketing consultants
@@ -39,7 +25,7 @@ Portfolio workflows for reconstructing historical accounting records and produci
 
 ## Professional Focus
 
-- E-commerce and CPG accounting operations
+- Commerce, CPG and SaaS accounting operations
 - QuickBooks Online system design, cleanup, and reporting
 - Shopify, Amazon, marketplace, processor, and retail-channel reconciliation
 - Accounts receivable, retailer deductions, and cash application
@@ -58,8 +44,8 @@ My credentials and platform experience include:
 - Certified Bookkeeper
 - A2X Certified Partner
 - Shopify Partner
-- B.S. in Accounting
+- B.S. in Accounting (in progress)
 
-## Portfolio Note
+## [Portfolio notice](NOTICE.md)
 
 The materials in this library are presented as professional portfolio examples. Demonstration data and examples are synthetic and do not contain client financial information, credentials, confidential reports, or contract terms.

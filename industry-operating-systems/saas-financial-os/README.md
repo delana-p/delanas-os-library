@@ -1,6 +1,8 @@
 # SaaS Financial OS
 
-> A portfolio build for subscription, sales-assisted, hybrid, and lean SaaS finance environments.
+> Synthetic case studies for subscription, sales-assisted, hybrid and lean SaaS teams.
+
+[Executive finance example](examples/synthetic-executive-finance-package.md) · [Portfolio notice](NOTICE.md)
 
 Designed by **Delana Prudhomme**, this project demonstrates the financial operations needed to connect recurring billing, customer contracts, cash, accounts receivable, revenue, SaaS metrics, forecasting, and executive reporting.
 
@@ -13,7 +15,7 @@ Designed by **Delana Prudhomme**, this project demonstrates the financial operat
 | Hybrid B2B + self-serve SaaS | Contracted enterprise customers and online subscriptions | Separate revenue motions, consolidated reporting, and segmented SaaS metrics |
 | Lean SaaS finance function | QBO, subscription systems, controlled reporting models, and collaboration tools | Cash, runway, AR, KPIs, budget-to-actuals, and executive finance access |
 
-## What This Portfolio Demonstrates
+## Reporting design
 
 - Subscription billing and cash reconciliation
 - Deferred and recognized revenue oversight
@@ -22,10 +24,10 @@ Designed by **Delana Prudhomme**, this project demonstrates the financial operat
 - MRR and ARR movement reporting
 - New, expansion, contraction, and churn analysis
 - Hybrid revenue reporting by customer motion
-- Cash-flow forecasting, burn, and runway monitoring
+- Illustrative runway using a supplied burn assumption. A full cash forecast is outside this example.
 - Budget-to-actual and operating-expense analysis
 - QuickBooks Online alignment and month-end reporting
-- Executive dashboards and finance question support
+- Executive reporting layouts and sample finance questions
 
 ## Portfolio Workflows
 

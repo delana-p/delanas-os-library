@@ -1,6 +1,8 @@
-# E-Commerce Financial OS
+# Commerce Financial OS
 
-> A portfolio build for complex, multi-channel e-commerce and consumer-product businesses.
+> Synthetic design study for consumer products and multichannel retail. Distribution inventory and 3PL fulfillment are covered. Production costing is outside this example.
+
+[Close package](examples/synthetic-close-package.md) · [Architecture](docs/architecture.md) · [Review controls](docs/control-framework.md)
 
 Designed by **Delana Prudhomme**, this project demonstrates the financial operations required to bring DTC, marketplace, wholesale, national retail, and 3PL activity into a reliable accounting and reporting environment.
 
@@ -13,7 +15,7 @@ Designed by **Delana Prudhomme**, this project demonstrates the financial operat
 | High-volume DTC + national retail | Shopify, Amazon, specialty retail, and big-box relationships | High-volume close, retailer activity, gross-to-net reporting, and channel visibility |
 | CPG + DTC + 3PL | National retail, Shopify, inventory, and outsourced fulfillment | Inventory, COGS, fulfillment costs, and channel profitability |
 
-## What This Portfolio Demonstrates
+## Proposed controls and reporting
 
 - Financial workflows tailored to different revenue channels
 - Multi-channel sales and settlement reconciliation

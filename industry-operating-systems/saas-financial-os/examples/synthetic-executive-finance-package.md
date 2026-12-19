@@ -27,7 +27,11 @@
 | Churn | ($2,500) |
 | **Ending MRR** | **$107,000** |
 
-## Executive Reporting Views
+## Reading the example
+
+New and expansion revenue add $11,000 in MRR. Contraction and churn remove $4,000. Annualizing the resulting $107,000 produces $1,284,000 of run rate. This measure does not establish cash collected or revenue recognized. The nine-month runway assumes a constant $100,000 of monthly net burn and all $900,000 of cash available.
+
+## Proposed reporting views
 
 ### Revenue
 
